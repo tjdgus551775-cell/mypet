@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 검색용 글 페이지(scripts/guide-static.mjs 가 만듦. 여기서 고치지 말 것) -->
+    <script>
+      if (location.hostname === 'www.meongwol.co.kr') location.replace('https://meongwol.co.kr' + location.pathname + location.search + location.hash);
+      if (location.hostname.startsWith('test.')) {
+        var noIndex = document.createElement('meta');
+        noIndex.name = 'robots';
+        noIndex.content = 'noindex, nofollow';
+        document.head.appendChild(noIndex);
+        document.addEventListener('DOMContentLoaded', function () { document.title = '[미리보기] ' + document.title; });
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>멍월 안내 글 — 무지개다리, 펫로스, 사망신고 · 멍월</title>
+    <meta name="description" content="무지개다리 뜻, 펫로스 증후군, 강아지 사망신고처럼 반려동물을 떠나보낸 보호자들이 자주 찾는 이야기를 정리했어요." />
+    <link rel="canonical" href="https://meongwol.co.kr/guide/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="멍월" />
+    <meta property="og:title" content="멍월 안내 글 — 무지개다리, 펫로스, 사망신고" />
+    <meta property="og:description" content="무지개다리 뜻, 펫로스 증후군, 강아지 사망신고처럼 반려동물을 떠나보낸 보호자들이 자주 찾는 이야기를 정리했어요." />
+    <meta property="og:url" content="https://meongwol.co.kr/guide/" />
+    <meta property="og:image" content="https://meongwol.co.kr/aurora/home-sky.jpg" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="icon" type="image/png" href="/aurora/favicon.png?v=20261111" />
+    <link rel="apple-touch-icon" href="/aurora/apple-touch-icon.png?v=20261111" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://meongwol.co.kr/guide/#page","url":"https://meongwol.co.kr/guide/","name":"멍월 안내 글","inLanguage":"ko-KR","hasPart":[{"@id":"https://meongwol.co.kr/guide/rainbow-bridge/#article"},{"@id":"https://meongwol.co.kr/guide/pet-loss/#article"},{"@id":"https://meongwol.co.kr/guide/death-report/#article"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"멍월","item":"https://meongwol.co.kr/"},{"@type":"ListItem","position":2,"name":"안내 글","item":"https://meongwol.co.kr/guide/"}]}]}</script>
+    <style>
+      :root { --night:#10143c; --night-2:#1d2560; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); --ink:#f4f1ff; --soft:#c9c6e6; --moon:#ffe7a8; }
+      * { box-sizing:border-box; }
+      html { background:var(--night); }
+      body { margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(120% 70% at 80% 0%,#3a3f8f 0%,var(--night-2) 38%,var(--night) 75%);
+        font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; line-height:1.8; word-break:keep-all;
+        padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px)); }
+      .wrap { max-width:720px; margin:0 auto; padding:28px 0 56px; }
+      .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+      .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:20px; }
+      .brand img { width:40px; height:40px; border-radius:12px; }
+      .start { flex:none; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:15px; padding:9px 16px; border-radius:999px; }
+      .crumb { margin:28px 0 0; font-size:14px; color:var(--soft); } .crumb a { color:var(--soft); }
+      h1 { font-size:clamp(25px,6vw,33px); line-height:1.35; margin:8px 0 10px; text-wrap:balance; }
+      h2 { font-size:19px; line-height:1.45; color:var(--moon); margin:30px 0 6px; }
+      h3 { font-size:16px; color:var(--moon); margin:16px 0 2px; }
+      p { margin:0 0 10px; } ul { margin:0 0 10px; padding-left:22px; }
+      .lead { color:var(--soft); }
+      .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin:14px 0; }
+      .box ul, .box p:last-child { margin-bottom:0; }
+      .faq { margin-top:34px; border-top:1px solid var(--line); padding-top:4px; }
+      .cards { display:grid; gap:12px; margin-top:22px; }
+      .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px; color:var(--ink); text-decoration:none; }
+      .card b { color:var(--moon); font-size:17px; } .card span { display:block; color:var(--soft); font-size:14px; margin-top:4px; }
+      .more { margin-top:34px; } .more a { color:var(--soft); }
+      .cta { text-align:center; margin:32px 0 8px; }
+      .cta a { display:inline-block; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:17px; padding:13px 28px; border-radius:999px; }
+      footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:13px; line-height:1.8; }
+      footer a { color:var(--soft); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"><img src="/aurora/icon-192.png" alt="" width="40" height="40" />멍월</a>
+        <a class="start" href="/">시작하기</a>
+      </header>
+      <main>
+        <h1>멍월 안내 글</h1>
+        <p class="lead">반려동물을 떠나보낸 보호자들이 자주 찾는 이야기를 정리했어요.</p>
+        <div class="cards">
+          <a class="card" href="/guide/rainbow-bridge/"><b>강아지 무지개다리 뜻 — 유래와 위로의 말</b><span>무지개다리를 건넜다는 말의 뜻, 「Rainbow Bridge」 산문시에서 온 유래, 사람에게 써도 되는지, 아이를 보낸 보호자에게 건넬 위로의 말을 정리했어요.</span></a>
+          <a class="card" href="/guide/pet-loss/"><b>펫로스 증후군 — 증상, 얼마나 가는지, 견디는 방법</b><span>반려동물을 떠나보낸 뒤 찾아오는 펫로스 증후군의 증상, 얼마나 오래 가는지, 슬픔을 견디는 방법과 도움받을 곳을 정리했어요.</span></a>
+          <a class="card" href="/guide/death-report/"><b>강아지 사망신고 — 30일 기한과 하는 방법</b><span>동물등록한 강아지가 세상을 떠나면 30일 안에 해야 하는 사망신고(동물등록 변경신고)를 온라인·구청 방문 방법과 준비물까지 순서대로 정리했어요.</span></a>
+        </div>
+        <p class="cta"><a href="/">멍월에서 우리 아이 다시 만나기</a></p>
+      </main>
+      <footer>
+        <div>델타가이드 · 대표 한성현 · 사업자등록번호 203-11-95607 · 통신판매업 신고 제2026-경기하남-2014호 · 경기도 하남시 감일순환로 130, 601동 814호 · 고객센터 010-4999-5591 · tjdgus551775@naver.com</div>
+        <div><a href="/faq/">자주 묻는 질문</a> · <a href="/#/terms">이용약관</a> · <a href="/#/privacy"><b>개인정보처리방침</b></a> · <a href="https://blog.naver.com/meongwol2">멍월 블로그</a></div>
+      </footer>
+    </div>
+  </body>
+</html>
