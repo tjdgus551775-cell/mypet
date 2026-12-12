@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 검색용 글 페이지(scripts/guide-static.mjs 가 만듦. 여기서 고치지 말 것) -->
+    <script>
+      if (location.hostname === 'www.meongwol.co.kr') location.replace('https://meongwol.co.kr' + location.pathname + location.search + location.hash);
+      if (location.hostname.startsWith('test.')) {
+        var noIndex = document.createElement('meta');
+        noIndex.name = 'robots';
+        noIndex.content = 'noindex, nofollow';
+        document.head.appendChild(noIndex);
+        document.addEventListener('DOMContentLoaded', function () { document.title = '[미리보기] ' + document.title; });
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>강아지 49재 — 날짜 계산기와 집에서 지내는 법 · 멍월</title>
+    <meta name="description" content="떠난 날을 넣으면 강아지 49재 날짜(초재부터 막재까지)와 100일을 바로 계산해요. 49재를 세는 법, 절에서 하는 경우, 집에서 조용히 지내는 방법도 정리했어요." />
+    <link rel="canonical" href="https://meongwol.co.kr/guide/49jae/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="멍월" />
+    <meta property="og:title" content="강아지 49재 — 날짜 계산기와 집에서 지내는 법" />
+    <meta property="og:description" content="떠난 날을 넣으면 강아지 49재 날짜(초재부터 막재까지)와 100일을 바로 계산해요. 49재를 세는 법, 절에서 하는 경우, 집에서 조용히 지내는 방법도 정리했어요." />
+    <meta property="og:url" content="https://meongwol.co.kr/guide/49jae/" />
+    <meta property="og:image" content="https://meongwol.co.kr/aurora/home-sky.jpg" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="icon" type="image/png" href="/aurora/favicon.png?v=20261111" />
+    <link rel="apple-touch-icon" href="/aurora/apple-touch-icon.png?v=20261111" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://meongwol.co.kr/guide/49jae/#article","headline":"강아지 49재 — 날짜 계산기와 집에서 지내는 법","description":"떠난 날을 넣으면 강아지 49재 날짜(초재부터 막재까지)와 100일을 바로 계산해요. 49재를 세는 법, 절에서 하는 경우, 집에서 조용히 지내는 방법도 정리했어요.","inLanguage":"ko-KR","url":"https://meongwol.co.kr/guide/49jae/","mainEntityOfPage":"https://meongwol.co.kr/guide/49jae/","image":"https://meongwol.co.kr/aurora/home-sky.jpg","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@type":"Organization","name":"멍월","url":"https://meongwol.co.kr/"},"publisher":{"@id":"https://meongwol.co.kr/#organization"}},{"@type":"FAQPage","@id":"https://meongwol.co.kr/guide/49jae/#faq","url":"https://meongwol.co.kr/guide/49jae/","inLanguage":"ko-KR","mainEntity":[{"@type":"Question","name":"49재는 떠난 날을 포함해서 세나요?","acceptedAnswer":{"@type":"Answer","text":"대부분 떠난 날을 1일째로 세요. 그래서 떠난 날에 48일을 더한 날이 49재예요. 다르게 세는 곳도 있으니 절에서 지낸다면 확인하세요."}},{"@type":"Question","name":"49재를 꼭 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"아니에요. 지내지 않아도 괜찮아요. 아이를 기억하고 싶은 마음이 들 때 편한 방법으로 하면 돼요."}},{"@type":"Question","name":"100일은 언제인가요?","acceptedAnswer":{"@type":"Answer","text":"49재와 같은 방식으로 세면 떠난 날에 99일을 더한 날이에요. 위 계산기에서 함께 볼 수 있어요."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"멍월","item":"https://meongwol.co.kr/"},{"@type":"ListItem","position":2,"name":"안내 글","item":"https://meongwol.co.kr/guide/"},{"@type":"ListItem","position":3,"name":"강아지 49재","item":"https://meongwol.co.kr/guide/49jae/"}]}]}</script>
+    <style>
+      :root { --night:#10143c; --night-2:#1d2560; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); --ink:#f4f1ff; --soft:#c9c6e6; --moon:#ffe7a8; }
+      * { box-sizing:border-box; }
+      html { background:var(--night); }
+      body { margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(120% 70% at 80% 0%,#3a3f8f 0%,var(--night-2) 38%,var(--night) 75%);
+        font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; line-height:1.8; word-break:keep-all;
+        padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px)); }
+      .wrap { max-width:720px; margin:0 auto; padding:28px 0 56px; }
+      .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+      .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:20px; }
+      .brand img { width:40px; height:40px; border-radius:12px; }
+      .start { flex:none; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:15px; padding:9px 16px; border-radius:999px; }
+      .crumb { margin:28px 0 0; font-size:14px; color:var(--soft); } .crumb a { color:var(--soft); }
+      h1 { font-size:clamp(25px,6vw,33px); line-height:1.35; margin:8px 0 10px; text-wrap:balance; }
+      h2 { font-size:19px; line-height:1.45; color:var(--moon); margin:30px 0 6px; }
+      h3 { font-size:16px; color:var(--moon); margin:16px 0 2px; }
+      p { margin:0 0 10px; } ul { margin:0 0 10px; padding-left:22px; }
+      .lead { color:var(--soft); }
+      .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin:14px 0; }
+      .box ul, .box p:last-child { margin-bottom:0; }
+      .faq { margin-top:34px; border-top:1px solid var(--line); padding-top:4px; }
+      .cards { display:grid; gap:12px; margin-top:22px; }
+      .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px; color:var(--ink); text-decoration:none; }
+      .card b { color:var(--moon); font-size:17px; } .card span { display:block; color:var(--soft); font-size:14px; margin-top:4px; }
+      .more { margin-top:34px; } .more a { color:var(--soft); }
+      .cta { text-align:center; margin:32px 0 8px; }
+      .cta a { display:inline-block; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:17px; padding:13px 28px; border-radius:999px; }
+      footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:13px; line-height:1.8; }
+      footer a { color:var(--soft); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"><img src="/aurora/icon-192.png" alt="" width="40" height="40" />멍월</a>
+        <a class="start" href="/">시작하기</a>
+      </header>
+      <main>
+        <p class="crumb"><a href="/guide/">안내 글</a></p>
+        <article>
+        <h1>강아지 49재 — 날짜 계산기와 집에서 지내는 법</h1>
+        <p class="lead">아이가 떠난 지 49일째 되는 날을 기억하는 보호자가 많아요. 날짜를 먼저 계산해 보고, 그날 어떻게 보낼지 천천히 정해 보세요.</p>
+
+<h2>강아지 49재 날짜 계산기</h2>
+<div class="box" id="calc">
+<p><label for="d49">아이가 떠난 날</label><br /><input id="d49" type="date" style="font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#222;max-width:100%" /></p>
+<div id="r49" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var input = document.getElementById('d49'), out = document.getElementById('r49');
+  var names = ['초재', '2재', '3재', '4재', '5재', '6재', '7재(막재·49재)'];
+  var week = ['일', '월', '화', '수', '목', '금', '토'];
+  function fmt(d) { return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + week[d.getDay()] + ')'; }
+  function add(base, n) { var d = new Date(base); d.setDate(d.getDate() + n); return d; }
+  function run() {
+    if (!input.value) { out.innerHTML = '<p>날짜를 고르면 여기에 49재 날짜가 나와요.</p>'; return; }
+    var p = input.value.split('-'), base = new Date(+p[0], +p[1] - 1, +p[2]);
+    var rows = names.map(function (n, i) { return '<li>' + n + ': <b>' + fmt(add(base, 6 + i * 7)) + '</b></li>'; }).join('');
+    out.innerHTML = '<p><b>49재: ' + fmt(add(base, 48)) + '</b></p><ul>' + rows + '<li>100일: <b>' + fmt(add(base, 99)) + '</b></li></ul><p style="font-size:14px;color:var(--soft)">떠난 날을 1일째로 셌어요.</p>';
+  }
+  input.addEventListener('change', run); run();
+})();
+</script>
+<h2>49재는 어떻게 세나요?</h2>
+<p>떠난 날을 1일째로 세는 게 가장 흔해요. 그래서 49재는 떠난 날에 48일을 더한 날이에요. 예를 들어 1월 1일에 떠났다면 49재는 2월 18일이에요. 떠난 요일의 하루 전 요일이 49재가 돼요(수요일에 떠났다면 화요일).</p>
+<p>집안이나 절에 따라 떠난 다음 날부터 세는 곳도 있어요. 절에서 지낼 거라면 날짜를 한 번 확인하세요.</p>
+<h2>초재, 막재는 무엇인가요?</h2>
+<p>떠난 날부터 7일마다 한 번씩, 일곱 번 지내는 것을 칠재라고 해요. 첫 번째가 초재, 마지막 일곱 번째가 막재이고 이 막재를 흔히 49재라고 불러요. 요즘은 일곱 번을 다 하기보다 막재 한 번만 지내는 경우가 많아요.</p>
+<h2>강아지도 49재를 하나요?</h2>
+<p>네, 하는 보호자가 늘고 있어요. 반려동물 49재를 받아 주는 절도 있고, 집에서 조용히 지내는 분이 더 많아요. 꼭 해야 하는 일은 아니에요. 아이를 한 번 더 기억하는 날로 생각하면 돼요.</p>
+<h2>집에서는 어떻게 지내나요?</h2>
+<div class="box"><ul>
+<li>아이 사진 앞에 초를 켜고 좋아하던 간식과 물을 놓아요.</li>
+<li>가족이 모여 아이 이름을 부르고, 함께한 이야기를 하나씩 나눠요.</li>
+<li>아이에게 편지를 써서 읽어 주거나 사진과 함께 넣어 둬요.</li>
+<li>같이 걷던 산책길을 한 바퀴 걸어요.</li>
+</ul></div>
+        <section class="faq">
+          <h2>자주 묻는 질문</h2>
+          <h3>49재는 떠난 날을 포함해서 세나요?</h3>
+          <p>대부분 떠난 날을 1일째로 세요. 그래서 떠난 날에 48일을 더한 날이 49재예요. 다르게 세는 곳도 있으니 절에서 지낸다면 확인하세요.</p>
+          <h3>49재를 꼭 해야 하나요?</h3>
+          <p>아니에요. 지내지 않아도 괜찮아요. 아이를 기억하고 싶은 마음이 들 때 편한 방법으로 하면 돼요.</p>
+          <h3>100일은 언제인가요?</h3>
+          <p>49재와 같은 방식으로 세면 떠난 날에 99일을 더한 날이에요. 위 계산기에서 함께 볼 수 있어요.</p>
+        </section>
+        <p class="more-outro">멍월에서는 매일 밤 9시부터 10시까지 아이 이름으로 등불을 띄울 수 있어요. 49재 밤에 아이 이름을 적어 하늘로 보내는 보호자도 있어요.</p>
+        </article>
+        <p class="cta"><a href="/">멍월에서 우리 아이 다시 만나기</a></p>
+        <p class="more">다른 글: <a href="/guide/rainbow-bridge/">강아지 무지개다리 뜻</a> · <a href="/guide/pet-loss/">펫로스 증후군</a> · <a href="/guide/death-report/">강아지 사망신고</a> · <a href="/guide/dying-signs/">강아지 죽기 전 증상</a> · <a href="/guide/funeral/">강아지 장례 절차</a></p>
+      </main>
+      <footer>
+        <div>델타가이드 · 대표 한성현 · 사업자등록번호 203-11-95607 · 통신판매업 신고 제2026-경기하남-2014호 · 경기도 하남시 감일순환로 130, 601동 814호 · 고객센터 010-4999-5591 · tjdgus551775@naver.com</div>
+        <div><a href="/faq/">자주 묻는 질문</a> · <a href="/#/terms">이용약관</a> · <a href="/#/privacy"><b>개인정보처리방침</b></a> · <a href="https://blog.naver.com/meongwol2">멍월 블로그</a></div>
+      </footer>
+    </div>
+  </body>
+</html>

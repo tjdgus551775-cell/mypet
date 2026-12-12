@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 검색용 글 페이지(scripts/guide-static.mjs 가 만듦. 여기서 고치지 말 것) -->
+    <script>
+      if (location.hostname === 'www.meongwol.co.kr') location.replace('https://meongwol.co.kr' + location.pathname + location.search + location.hash);
+      if (location.hostname.startsWith('test.')) {
+        var noIndex = document.createElement('meta');
+        noIndex.name = 'robots';
+        noIndex.content = 'noindex, nofollow';
+        document.head.appendChild(noIndex);
+        document.addEventListener('DOMContentLoaded', function () { document.title = '[미리보기] ' + document.title; });
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>강아지 장례 절차 — 화장, 비용, 업체 고르는 법 · 멍월</title>
+    <meta name="description" content="강아지가 떠난 뒤 장례 순서, 땅에 묻어도 되는지, 개별화장과 합동화장 차이, 화장 비용, 등록된 동물장묘업체 찾는 법과 유골을 모시는 방법까지 정리했어요." />
+    <link rel="canonical" href="https://meongwol.co.kr/guide/funeral/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="멍월" />
+    <meta property="og:title" content="강아지 장례 절차 — 화장, 비용, 업체 고르는 법" />
+    <meta property="og:description" content="강아지가 떠난 뒤 장례 순서, 땅에 묻어도 되는지, 개별화장과 합동화장 차이, 화장 비용, 등록된 동물장묘업체 찾는 법과 유골을 모시는 방법까지 정리했어요." />
+    <meta property="og:url" content="https://meongwol.co.kr/guide/funeral/" />
+    <meta property="og:image" content="https://meongwol.co.kr/aurora/home-sky.jpg" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="icon" type="image/png" href="/aurora/favicon.png?v=20261111" />
+    <link rel="apple-touch-icon" href="/aurora/apple-touch-icon.png?v=20261111" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://meongwol.co.kr/guide/funeral/#article","headline":"강아지 장례 절차 — 화장, 비용, 업체 고르는 법","description":"강아지가 떠난 뒤 장례 순서, 땅에 묻어도 되는지, 개별화장과 합동화장 차이, 화장 비용, 등록된 동물장묘업체 찾는 법과 유골을 모시는 방법까지 정리했어요.","inLanguage":"ko-KR","url":"https://meongwol.co.kr/guide/funeral/","mainEntityOfPage":"https://meongwol.co.kr/guide/funeral/","image":"https://meongwol.co.kr/aurora/home-sky.jpg","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@type":"Organization","name":"멍월","url":"https://meongwol.co.kr/"},"publisher":{"@id":"https://meongwol.co.kr/#organization"}},{"@type":"FAQPage","@id":"https://meongwol.co.kr/guide/funeral/#faq","url":"https://meongwol.co.kr/guide/funeral/","inLanguage":"ko-KR","mainEntity":[{"@type":"Question","name":"동물병원에서 떠나면 유골을 받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"병원에 처리를 맡기면 받을 수 없어요. 유골을 원하면 병원에 말하고 등록된 장례업체로 옮기면 돼요."}},{"@type":"Question","name":"장례는 언제까지 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"보통 하루나 이틀 안에 치러요. 몸을 시원하게 두면 그동안 충분히 인사할 수 있어요."}},{"@type":"Question","name":"장례확인서는 꼭 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"사망신고 때 내라고 하는 지역이 있어요. 등록된 업체에서만 받을 수 있으니 꼭 받아 두세요."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"멍월","item":"https://meongwol.co.kr/"},{"@type":"ListItem","position":2,"name":"안내 글","item":"https://meongwol.co.kr/guide/"},{"@type":"ListItem","position":3,"name":"강아지 장례 절차","item":"https://meongwol.co.kr/guide/funeral/"}]}]}</script>
+    <style>
+      :root { --night:#10143c; --night-2:#1d2560; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); --ink:#f4f1ff; --soft:#c9c6e6; --moon:#ffe7a8; }
+      * { box-sizing:border-box; }
+      html { background:var(--night); }
+      body { margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(120% 70% at 80% 0%,#3a3f8f 0%,var(--night-2) 38%,var(--night) 75%);
+        font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; line-height:1.8; word-break:keep-all;
+        padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px)); }
+      .wrap { max-width:720px; margin:0 auto; padding:28px 0 56px; }
+      .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+      .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:20px; }
+      .brand img { width:40px; height:40px; border-radius:12px; }
+      .start { flex:none; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:15px; padding:9px 16px; border-radius:999px; }
+      .crumb { margin:28px 0 0; font-size:14px; color:var(--soft); } .crumb a { color:var(--soft); }
+      h1 { font-size:clamp(25px,6vw,33px); line-height:1.35; margin:8px 0 10px; text-wrap:balance; }
+      h2 { font-size:19px; line-height:1.45; color:var(--moon); margin:30px 0 6px; }
+      h3 { font-size:16px; color:var(--moon); margin:16px 0 2px; }
+      p { margin:0 0 10px; } ul { margin:0 0 10px; padding-left:22px; }
+      .lead { color:var(--soft); }
+      .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin:14px 0; }
+      .box ul, .box p:last-child { margin-bottom:0; }
+      .faq { margin-top:34px; border-top:1px solid var(--line); padding-top:4px; }
+      .cards { display:grid; gap:12px; margin-top:22px; }
+      .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px; color:var(--ink); text-decoration:none; }
+      .card b { color:var(--moon); font-size:17px; } .card span { display:block; color:var(--soft); font-size:14px; margin-top:4px; }
+      .more { margin-top:34px; } .more a { color:var(--soft); }
+      .cta { text-align:center; margin:32px 0 8px; }
+      .cta a { display:inline-block; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:17px; padding:13px 28px; border-radius:999px; }
+      footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:13px; line-height:1.8; }
+      footer a { color:var(--soft); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"><img src="/aurora/icon-192.png" alt="" width="40" height="40" />멍월</a>
+        <a class="start" href="/">시작하기</a>
+      </header>
+      <main>
+        <p class="crumb"><a href="/guide/">안내 글</a></p>
+        <article>
+        <h1>강아지 장례 절차 — 화장, 비용, 업체 고르는 법</h1>
+        <p class="lead">아이가 떠난 날은 아무 생각도 나지 않아요. 그래도 몇 가지만 알면 아이를 잘 보낼 수 있어요. 순서대로 정리했어요.</p>
+
+<h2>강아지 장례는 어떤 순서로 하나요?</h2>
+<p>아이 몸을 시원하게 두고, 등록된 장례업체에 연락해 화장하고, 유골과 장례확인서를 받는 순서예요.</p>
+<div class="box"><ul>
+<li><b>1. 몸 돌보기:</b> 깨끗한 패드 위에 바르게 눕히고, 수건으로 감싼 아이스팩을 머리와 배 옆에 둬요.</li>
+<li><b>2. 업체 연락:</b> 정부에 등록된 동물장묘업체에 연락해요. 집으로 데리러 오는 곳도 많아요.</li>
+<li><b>3. 상담:</b> 장례 방식과 비용을 듣고 정해요. 견적은 글로 받아 두세요.</li>
+<li><b>4. 염습과 작별:</b> 아이를 닦고 단장한 뒤 마지막 인사를 해요.</li>
+<li><b>5. 화장:</b> 몸무게에 따라 30분에서 2시간 넘게 걸려요.</li>
+<li><b>6. 유골 받기:</b> 유골을 곱게 갈아 유골함에 담아 줘요.</li>
+<li><b>7. 장례확인서 받기:</b> 사망신고 때 쓸 수 있으니 꼭 챙겨요.</li>
+</ul></div>
+<h2>집 마당이나 산에 묻어도 되나요?</h2>
+<p>안 돼요. 내 땅이라도 반려동물을 묻는 건 법으로 허용되지 않고, 과태료 같은 처벌을 받을 수 있어요. 직접 태우거나 아무 데나 두는 것도 마찬가지예요.</p>
+<h2>법으로 허용되는 방법은 무엇인가요?</h2>
+<div class="box"><ul>
+<li><b>등록된 동물장묘업체에서 화장:</b> 가장 많이 고르는 방법이에요. 유골을 돌려받을 수 있어요.</li>
+<li><b>동물병원에 맡기기:</b> 병원에서 떠났다면 병원이 의료폐기물로 처리할 수 있어요. 이 경우 유골은 돌려받지 못해요.</li>
+<li><b>종량제 봉투:</b> 병원 밖에서 떠난 아이는 법으로 생활폐기물이라 지역 조례에 따라 종량제 봉투에 넣는 것도 허용돼요.</li>
+</ul></div>
+<h2>개별화장과 합동화장은 무엇이 다른가요?</h2>
+<p>개별화장은 우리 아이만 따로 화장해서 유골을 돌려받아요. 보호자가 지켜보는 입회 화장과, 직원에게 맡기는 일임 화장이 있어요. 합동화장은 여러 아이를 함께 화장해서 비용이 낮지만 유골을 돌려받을 수 없어요. 개별화장을 약속하고 합동으로 하는 일이 있었다는 보도도 있으니, 걱정되면 입회를 요청하세요.</p>
+<h2>강아지 화장 비용은 얼마인가요?</h2>
+<p>몸무게와 업체, 장례 방식에 따라 차이가 커요. 한국소비자연맹이 수도권 21곳을 조사했을 때 5kg 강아지 기본 장례는 대부분 20만~30만 원이었고, 가장 비싼 상품은 143만 원으로 가장 싼 곳의 약 10배였어요. 수의, 관, 유골함을 더하면 비용이 올라가요. 꼭 전화로 먼저 물어보고, 견적을 글로 받아 두세요.</p>
+<h2>등록된 업체인지 어떻게 확인하나요?</h2>
+<p>국가동물보호정보시스템(animal.go.kr)의 동물장묘업 목록에서 업체 이름을 찾아보세요. 한국소비자원 조사에서는 장묘업체 누리집의 절반 넘게 등록증을 올려 두지 않았어요. 목록에 없으면 사는 곳 시·군·구청에 물어보세요.</p>
+<h2>유골은 어떻게 모시나요?</h2>
+<p>집에 유골함을 두는 분, 봉안당에 모시는 분, 수목장을 하는 분, 유골을 메모리얼 스톤으로 만드는 분이 있어요. 봉안당과 수목장은 해마다 비용이 들고, 스톤은 한 번만 내요. 서두르지 말고 가족과 함께 정하세요.</p>
+<h2>장례 뒤에 해야 할 일은요?</h2>
+<p>동물등록을 한 아이라면 30일 안에 사망신고를 해야 해요. 방법은 <a href="/guide/death-report/">강아지 사망신고</a> 글에 정리해 두었어요.</p>
+        <section class="faq">
+          <h2>자주 묻는 질문</h2>
+          <h3>동물병원에서 떠나면 유골을 받을 수 있나요?</h3>
+          <p>병원에 처리를 맡기면 받을 수 없어요. 유골을 원하면 병원에 말하고 등록된 장례업체로 옮기면 돼요.</p>
+          <h3>장례는 언제까지 해야 하나요?</h3>
+          <p>보통 하루나 이틀 안에 치러요. 몸을 시원하게 두면 그동안 충분히 인사할 수 있어요.</p>
+          <h3>장례확인서는 꼭 필요한가요?</h3>
+          <p>사망신고 때 내라고 하는 지역이 있어요. 등록된 업체에서만 받을 수 있으니 꼭 받아 두세요.</p>
+        </section>
+        <p class="more-outro">장례를 마친 뒤 아이가 보고 싶을 때, 멍월에서 아이 사진으로 3D 모습을 만들어 벚꽃 기억숲에서 다시 함께 걸을 수 있어요.</p>
+        </article>
+        <p class="cta"><a href="/">멍월에서 우리 아이 다시 만나기</a></p>
+        <p class="more">다른 글: <a href="/guide/rainbow-bridge/">강아지 무지개다리 뜻</a> · <a href="/guide/pet-loss/">펫로스 증후군</a> · <a href="/guide/death-report/">강아지 사망신고</a> · <a href="/guide/dying-signs/">강아지 죽기 전 증상</a> · <a href="/guide/49jae/">강아지 49재</a></p>
+      </main>
+      <footer>
+        <div>델타가이드 · 대표 한성현 · 사업자등록번호 203-11-95607 · 통신판매업 신고 제2026-경기하남-2014호 · 경기도 하남시 감일순환로 130, 601동 814호 · 고객센터 010-4999-5591 · tjdgus551775@naver.com</div>
+        <div><a href="/faq/">자주 묻는 질문</a> · <a href="/#/terms">이용약관</a> · <a href="/#/privacy"><b>개인정보처리방침</b></a> · <a href="https://blog.naver.com/meongwol2">멍월 블로그</a></div>
+      </footer>
+    </div>
+  </body>
+</html>
