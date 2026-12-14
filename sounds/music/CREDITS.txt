@@ -18,3 +18,9 @@ buckley-sleep.mp3
 
 memory-forest.mp3
   "기억 숲" by 멍월 (2026-12-02). 벚꽃 기억숲에 걸린 사진의 글로 만든 노래. 벚꽃 기억숲의 배경음악.
+
+What Child Is This (streamed from Wikimedia Commons, not stored here)
+  "What Child is This" by Kevin MacLeod (incompetech.com)
+  https://commons.wikimedia.org/wiki/File:What_Child_is_This_(ISRC_USUAN1100012).mp3
+  License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Used unmodified as looping background music of the Christmas forest walk (2026-12-15).
