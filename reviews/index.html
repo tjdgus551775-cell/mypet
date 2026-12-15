@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 검색용 글 페이지(scripts/guide-static.mjs 가 만듦. 여기서 고치지 말 것) -->
+    <script>
+      if (location.hostname === 'www.meongwol.co.kr') location.replace('https://meongwol.co.kr' + location.pathname + location.search + location.hash);
+      if (location.hostname.startsWith('test.')) {
+        var noIndex = document.createElement('meta');
+        noIndex.name = 'robots';
+        noIndex.content = 'noindex, nofollow';
+        document.head.appendChild(noIndex);
+        document.addEventListener('DOMContentLoaded', function () { document.title = '[미리보기] ' + document.title; });
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>멍월 이용 후기 — 떠난 아이를 다시 만난 보호자님들의 이야기 · 멍월</title>
+    <meta name="description" content="멍월에서 떠난 강아지·고양이를 3D로 다시 만난 보호자님들이 보내 주신 실제 메시지예요. 인스타그램 디엠과 스토리로 받은 말을 그대로 옮겼어요." />
+    <link rel="canonical" href="https://meongwol.co.kr/reviews/" />
+    
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="멍월" />
+    <meta property="og:title" content="멍월 이용 후기 — 떠난 아이를 다시 만난 보호자님들의 이야기" />
+    <meta property="og:description" content="멍월에서 떠난 강아지·고양이를 3D로 다시 만난 보호자님들이 보내 주신 실제 메시지예요. 인스타그램 디엠과 스토리로 받은 말을 그대로 옮겼어요." />
+    <meta property="og:url" content="https://meongwol.co.kr/reviews/" />
+    <meta property="og:image" content="https://meongwol.co.kr/aurora/walk-blossom.jpg" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="icon" type="image/png" href="/aurora/favicon.png?v=20261111" />
+    <link rel="apple-touch-icon" href="/aurora/apple-touch-icon.png?v=20261111" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://meongwol.co.kr/reviews/#page","url":"https://meongwol.co.kr/reviews/","name":"멍월 이용 후기 — 떠난 아이를 다시 만난 보호자님들의 이야기","description":"멍월에서 떠난 강아지·고양이를 3D로 다시 만난 보호자님들이 보내 주신 실제 메시지예요. 인스타그램 디엠과 스토리로 받은 말을 그대로 옮겼어요.","inLanguage":"ko-KR"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"멍월","item":"https://meongwol.co.kr/"},{"@type":"ListItem","position":2,"name":"이용 후기","item":"https://meongwol.co.kr/reviews/"}]}]}</script>
+    <style>
+      :root { --night:#10143c; --night-2:#1d2560; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); --ink:#f4f1ff; --soft:#c9c6e6; --moon:#ffe7a8; }
+      * { box-sizing:border-box; }
+      html { background:var(--night); }
+      body { margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(120% 70% at 80% 0%,#3a3f8f 0%,var(--night-2) 38%,var(--night) 75%);
+        font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; line-height:1.8; word-break:keep-all;
+        padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px)); }
+      .wrap { max-width:720px; margin:0 auto; padding:28px 0 56px; }
+      .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+      .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:20px; }
+      .brand img { width:40px; height:40px; border-radius:12px; }
+      .start { flex:none; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:15px; padding:9px 16px; border-radius:999px; }
+      .crumb { margin:28px 0 0; font-size:14px; color:var(--soft); } .crumb a { color:var(--soft); }
+      h1 { font-size:clamp(25px,6vw,33px); line-height:1.35; margin:8px 0 10px; text-wrap:balance; }
+      h2 { font-size:19px; line-height:1.45; color:var(--moon); margin:30px 0 6px; }
+      h3 { font-size:16px; color:var(--moon); margin:16px 0 2px; }
+      p { margin:0 0 10px; } ul { margin:0 0 10px; padding-left:22px; }
+      .lead { color:var(--soft); }
+      .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin:14px 0; }
+      .box ul, .box p:last-child { margin-bottom:0; }
+      .faq { margin-top:34px; border-top:1px solid var(--line); padding-top:4px; }
+      .cards { display:grid; gap:12px; margin-top:22px; }
+      .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px; color:var(--ink); text-decoration:none; }
+      .card b { color:var(--moon); font-size:17px; } .card span { display:block; color:var(--soft); font-size:14px; margin-top:4px; }
+      .more { margin-top:34px; } .more a { color:var(--soft); }
+      .cta { text-align:center; margin:32px 0 8px; }
+      .cta a { display:inline-block; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:17px; padding:13px 28px; border-radius:999px; }
+      .pair, .shots { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:22px 0; }
+      figure { margin:0; } figure img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:16px; border:1px solid var(--line); }
+      .shots img { aspect-ratio:4/3; }
+      figcaption { font-size:13px; color:var(--soft); text-align:center; margin-top:6px; }
+      .steps { padding-left:22px; } .steps li { margin-bottom:8px; }
+      .reviews { display:grid; gap:14px; margin:22px 0; }
+      .review { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
+      .review blockquote { margin:0; font-size:17px; line-height:1.75; }
+      .review blockquote::before { content:'“'; color:var(--moon); font-size:28px; line-height:0; margin-right:4px; vertical-align:-8px; }
+      .review figcaption { text-align:left; margin-top:10px; }
+      .review .pet { display:block; width:160px; max-width:100%; aspect-ratio:1; object-fit:cover; border-radius:14px; margin-top:12px; border:1px solid var(--line); }
+      .review details { margin-top:10px; font-size:13px; color:var(--soft); } .review summary { cursor:pointer; }
+      .review details img { display:block; width:100%; max-width:360px; border-radius:12px; margin-top:8px; }
+      footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:13px; line-height:1.8; }
+      footer a { color:var(--soft); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"><img src="/aurora/icon-192.png" alt="" width="40" height="40" />멍월</a>
+        <a class="start" href="/">시작하기</a>
+      </header>
+      <main>
+        <h1>멍월 이용 후기</h1>
+        <p class="lead">떠난 아이를 멍월에서 다시 만난 보호자님들이 보내 주신 메시지예요. 받은 말을 고치지 않고 그대로 옮겼고, 이름은 가렸어요.</p>
+        <div class="reviews">
+          <figure class="review">
+            <blockquote>지금 만들어서 아이 노는거 보고 왔는데 눈물나네요ㅠㅠ 아파서 떠나기전엔 뛰지도 걷지도 못했는데 너무 행복해 보이네요. 감사합니다 오늘은 좀 마음 편하게 잠들수 있을것 같아요. 좋은밤 되세요</blockquote>
+            <figcaption>보호자님 · 인스타그램 디엠 · 2026.11.27</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>안녕하세요! 덕분에 우리 강아지가 뛰어노는 모습을 보니 맘이 그나마 편해졌어요. 감사합니다</blockquote>
+            <figcaption>강아지 보호자님 · 인스타그램 디엠 · 2026.12.01</figcaption>
+            <details><summary>받은 메시지 원본 보기</summary><img src="/aurora/reviews/msg-b.jpg" alt="보호자님이 보낸 메시지 화면" loading="lazy" /></details>
+          </figure>
+          <figure class="review">
+            <blockquote>감사합니다! 덕분에 우울했던 하루하루가 나아지고있습니다. 🤍</blockquote>
+            <figcaption>보호자님 · 인스타그램 디엠 · 2026.12.01</figcaption>
+            <details><summary>받은 메시지 원본 보기</summary><img src="/aurora/reviews/msg-a.jpg" alt="보호자님이 보낸 메시지 화면" loading="lazy" /></details>
+          </figure>
+          <figure class="review">
+            <blockquote>너무좋아요 너무 감사해요 ㅜ 아이 추억할수있어서 너무 좋아요 … 그래도 너무 만족해요🙏🏻 제가 오늘 여러분에게 알려드렸습니다 너무 감사합니다 ㅜㅜ</blockquote>
+            <figcaption>보호자님 · 인스타그램 디엠 · 2026.12.02</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>감사합니다… 우리 쿠키 이쁘게 만들어주셔서</blockquote>
+            <figcaption>쿠키 보호자님 (고양이) · 인스타그램 스토리 · 2026.12.02</figcaption>
+            <img class="pet" src="/aurora/reviews/cookie-3d.jpg" alt="멍월에서 화관을 쓴 3D 고양이 쿠키" loading="lazy" />
+          </figure>
+        </div>
+        <p class="cta"><a href="/">멍월에서 우리 아이 다시 만나기</a></p>
+        <p class="more"><a href="/faq/">자주 묻는 질문</a> · <a href="/guide/">안내 글</a> · <a href="/pricing/">가격</a></p>
+      </main>
+      <footer>
+        <div>델타가이드 · 대표 한성현 · 사업자등록번호 203-11-95607 · 통신판매업 신고 제2026-경기하남-2014호 · 경기도 하남시 감일순환로 130, 601동 814호 · 고객센터 010-4999-5591 · tjdgus551775@naver.com</div>
+        <div><a href="/faq/">자주 묻는 질문</a> · <a href="/reviews/">이용 후기</a> · <a href="/#/terms">이용약관</a> · <a href="/#/privacy"><b>개인정보처리방침</b></a> · <a href="https://blog.naver.com/meongwol2">멍월 블로그</a></div>
+      </footer>
+    </div>
+  </body>
+</html>
