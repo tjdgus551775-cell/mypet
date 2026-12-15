@@ -91,6 +91,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://meongwol.co.kr/guide/cat-dying-signs/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://meongwol.co.kr/guide/cat-loss/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://meongwol.co.kr/en/guide/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
