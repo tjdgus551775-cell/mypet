@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 검색용 글 페이지(scripts/guide-static.mjs 가 만듦. 여기서 고치지 말 것) -->
+    <script>
+      if (location.hostname === 'www.meongwol.co.kr') location.replace('https://meongwol.co.kr' + location.pathname + location.search + location.hash);
+      if (location.hostname.startsWith('test.')) {
+        var noIndex = document.createElement('meta');
+        noIndex.name = 'robots';
+        noIndex.content = 'noindex, nofollow';
+        document.head.appendChild(noIndex);
+        document.addEventListener('DOMContentLoaded', function () { document.title = '[미리보기] ' + document.title; });
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>고양이 무지개다리 — 떠나보낸 뒤 마음 돌보기 · 멍월</title>
+    <meta name="description" content="고양이를 떠나보낸 슬픔이 왜 이렇게 큰지, 많은 보호자가 느끼는 죄책감, 마음을 돌보는 방법, 남은 고양이와 아이 돌보기, 도움이 필요한 때를 정리했어요." />
+    <link rel="canonical" href="https://meongwol.co.kr/guide/cat-loss/" />
+    <link rel="alternate" hreflang="ko" href="https://meongwol.co.kr/guide/cat-loss/" />
+    <link rel="alternate" hreflang="en" href="https://meongwol.co.kr/en/guide/losing-a-cat/" />
+    <link rel="alternate" hreflang="x-default" href="https://meongwol.co.kr/guide/cat-loss/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="멍월" />
+    <meta property="og:title" content="고양이 무지개다리 — 떠나보낸 뒤 마음 돌보기" />
+    <meta property="og:description" content="고양이를 떠나보낸 슬픔이 왜 이렇게 큰지, 많은 보호자가 느끼는 죄책감, 마음을 돌보는 방법, 남은 고양이와 아이 돌보기, 도움이 필요한 때를 정리했어요." />
+    <meta property="og:url" content="https://meongwol.co.kr/guide/cat-loss/" />
+    <meta property="og:image" content="https://meongwol.co.kr/aurora/home-sky.jpg" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="icon" type="image/png" href="/aurora/favicon.png?v=20261111" />
+    <link rel="apple-touch-icon" href="/aurora/apple-touch-icon.png?v=20261111" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://meongwol.co.kr/guide/cat-loss/#article","headline":"고양이 무지개다리 — 떠나보낸 뒤 마음 돌보기","description":"고양이를 떠나보낸 슬픔이 왜 이렇게 큰지, 많은 보호자가 느끼는 죄책감, 마음을 돌보는 방법, 남은 고양이와 아이 돌보기, 도움이 필요한 때를 정리했어요.","inLanguage":"ko-KR","url":"https://meongwol.co.kr/guide/cat-loss/","mainEntityOfPage":"https://meongwol.co.kr/guide/cat-loss/","image":"https://meongwol.co.kr/aurora/home-sky.jpg","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Organization","name":"멍월","url":"https://meongwol.co.kr/"},"publisher":{"@id":"https://meongwol.co.kr/#organization"}},{"@type":"FAQPage","@id":"https://meongwol.co.kr/guide/cat-loss/#faq","url":"https://meongwol.co.kr/guide/cat-loss/","inLanguage":"ko-KR","mainEntity":[{"@type":"Question","name":"고양이를 잃은 슬픔은 얼마나 가나요?","acceptedAnswer":{"@type":"Answer","text":"정해진 기간은 없어요. 가장 아픈 시기는 몇 주에서 몇 달에 걸쳐 조금씩 옅어지지만, 기일이나 생일에 다시 찾아오기도 해요. 슬픔이 파도처럼 오는 건 자연스러워요."}},{"@type":"Question","name":"떠난 아이가 아직 곁에 있는 것 같아요.","acceptedAnswer":{"@type":"Answer","text":"많은 보호자가 한동안 아이 소리를 듣거나 느낀다고 해요. 늘 곁에 있던 아이라 그래요. 시간이 지나면 천천히 옅어져요."}},{"@type":"Question","name":"새 고양이는 언제 데려와야 하나요?","acceptedAnswer":{"@type":"Answer","text":"마음이 준비됐을 때요. 새 아이가 떠난 아이를 대신할 수는 없지만, 때가 되면 마음에 다시 자리가 생기는 분이 많아요."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"멍월","item":"https://meongwol.co.kr/"},{"@type":"ListItem","position":2,"name":"안내 글","item":"https://meongwol.co.kr/guide/"},{"@type":"ListItem","position":3,"name":"고양이 무지개다리","item":"https://meongwol.co.kr/guide/cat-loss/"}]}]}</script>
+    <style>
+      :root { --night:#10143c; --night-2:#1d2560; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); --ink:#f4f1ff; --soft:#c9c6e6; --moon:#ffe7a8; }
+      * { box-sizing:border-box; }
+      html { background:var(--night); }
+      body { margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(120% 70% at 80% 0%,#3a3f8f 0%,var(--night-2) 38%,var(--night) 75%);
+        font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; line-height:1.8; word-break:keep-all;
+        padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px)); }
+      .wrap { max-width:720px; margin:0 auto; padding:28px 0 56px; }
+      .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+      .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:20px; }
+      .brand img { width:40px; height:40px; border-radius:12px; }
+      .start { flex:none; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:15px; padding:9px 16px; border-radius:999px; }
+      .crumb { margin:28px 0 0; font-size:14px; color:var(--soft); } .crumb a { color:var(--soft); }
+      h1 { font-size:clamp(25px,6vw,33px); line-height:1.35; margin:8px 0 10px; text-wrap:balance; }
+      h2 { font-size:19px; line-height:1.45; color:var(--moon); margin:30px 0 6px; }
+      h3 { font-size:16px; color:var(--moon); margin:16px 0 2px; }
+      p { margin:0 0 10px; } ul { margin:0 0 10px; padding-left:22px; }
+      .lead { color:var(--soft); }
+      .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin:14px 0; }
+      .box ul, .box p:last-child { margin-bottom:0; }
+      .faq { margin-top:34px; border-top:1px solid var(--line); padding-top:4px; }
+      .cards { display:grid; gap:12px; margin-top:22px; }
+      .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px; color:var(--ink); text-decoration:none; }
+      .card b { color:var(--moon); font-size:17px; } .card span { display:block; color:var(--soft); font-size:14px; margin-top:4px; }
+      .more { margin-top:34px; } .more a { color:var(--soft); }
+      .cta { text-align:center; margin:32px 0 8px; }
+      .cta a { display:inline-block; background:var(--moon); color:#2a2350; text-decoration:none; font-weight:700; font-size:17px; padding:13px 28px; border-radius:999px; }
+      .pair, .shots { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:22px 0; }
+      figure { margin:0; } figure img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:16px; border:1px solid var(--line); }
+      .shots img { aspect-ratio:4/3; }
+      figcaption { font-size:13px; color:var(--soft); text-align:center; margin-top:6px; }
+      .steps { padding-left:22px; } .steps li { margin-bottom:8px; }
+      .reviews { display:grid; gap:14px; margin:22px 0; }
+      .review { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
+      .review blockquote { margin:0; font-size:17px; line-height:1.75; }
+      .review blockquote::before { content:'“'; color:var(--moon); font-size:28px; line-height:0; margin-right:4px; vertical-align:-8px; }
+      .review figcaption { text-align:left; margin-top:10px; }
+      .review .pet { display:block; width:160px; max-width:100%; aspect-ratio:1; object-fit:cover; border-radius:14px; margin-top:12px; border:1px solid var(--line); }
+      .review details { margin-top:10px; font-size:13px; color:var(--soft); } .review summary { cursor:pointer; }
+      .review details img { display:block; width:100%; max-width:360px; border-radius:12px; margin-top:8px; }
+      footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:13px; line-height:1.8; }
+      footer a { color:var(--soft); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"><img src="/aurora/icon-192.png" alt="" width="40" height="40" />멍월</a>
+        <a class="start" href="/">시작하기</a>
+      </header>
+      <main>
+        <p class="crumb"><a href="/guide/">안내 글</a></p>
+        <article>
+        <h1>고양이 무지개다리 — 떠나보낸 뒤 마음 돌보기</h1>
+        <p class="lead">무릎 위의 무게, 현관에서의 마중, 옆방에서 들리던 작은 소리. 고양이는 하루의 작은 순간마다 함께였어요. 그 아이가 떠난 집의 고요함은 생각보다 크게 느껴져요.</p>
+
+<h2>고양이를 떠나보내면 왜 이렇게 힘든가요?</h2>
+<p>고양이는 15년 넘게 함께 사는 경우가 많아요. 이사, 이별, 힘든 시기를 늘 곁에서 지켜 준 아이예요. 그런 존재를 잃는 건 진짜 상실이고, 크게 슬퍼하는 게 당연해요.</p>
+<p>"고양이는 독립적이잖아"라는 말을 들으면 슬픔이 작아야 할 것 같지만 그렇지 않아요. 아이와 나눈 마음은 진짜였어요.</p>
+<h2>왜 자꾸 내 탓 같을까요?</h2>
+<p>죄책감은 펫로스에서 가장 흔한 마음이에요. 고양이는 아픈 걸 숨기기 때문에 "더 일찍 알아챘어야 했는데" 하는 보호자가 많아요. 안락사를 골랐다면 때가 맞았는지 자꾸 되묻게 돼요. 그때 아는 만큼, 사랑하는 마음으로 가장 좋은 선택을 했다는 걸 기억해 주세요.</p>
+<h2>마음을 돌보는 방법</h2>
+<div class="box"><ul>
+<li><b>충분히 슬퍼해요.</b> 고양이를 잃고 슬퍼하는 데 누구의 허락도 필요 없어요.</li>
+<li><b>하루 리듬을 지켜요.</b> 밥 먹고, 자고, 잠깐이라도 밖에 나가요.</li>
+<li><b>물건 정리는 천천히 해요.</b> 담요를 빨거나 밥그릇을 치우는 데 정해진 날은 없어요.</li>
+<li><b>기억할 것을 만들어요.</b> 사진첩, 액자, 발도장, 아이에게 쓰는 짧은 편지도 좋아요.</li>
+<li><b>이해해 주는 사람과 이야기해요.</b> 반려동물을 떠나보낸 친구나 펫로스 모임이 도움이 돼요.</li>
+</ul></div>
+<h2>남은 고양이는 어떻게 돌보나요?</h2>
+<p>고양이도 함께 살던 친구가 없어진 걸 알아채요. 집 안을 찾아다니거나, 울거나, 밥을 덜 먹거나, 보호자에게 더 붙어 있기도 해요. 밥 시간과 놀이를 평소대로 지키고 관심을 조금 더 주세요. 밥을 계속 안 먹으면 수의사에게 연락하세요.</p>
+<h2>아이들에게는 어떻게 말해 주나요?</h2>
+<p>"멀리 갔어"보다 "몸이 많이 아파서 숨을 멈췄어"처럼 쉽고 정확하게 말해 주는 게 좋아요. 아이가 그림이나 편지로 인사할 수 있게 해 주세요.</p>
+<h2>도움이 필요한 때는 언제인가요?</h2>
+<p>몇 주가 지나도 잠을 못 자고, 밥을 못 먹고, 하루를 보내기 힘들다면 병원이나 상담을 찾아 주세요. 나쁜 생각이 든다면 혼자 견디지 말고 자살예방상담전화 109에 전화하세요. 하루 종일 받아요.</p>
+<h2>고양이도 사망신고를 해야 하나요?</h2>
+<p>고양이는 동물등록이 의무가 아니에요. 다만 등록을 했다면 30일 안에 강아지와 같은 방법으로 신고해요. 방법은 <a href="/guide/death-report/">반려동물 사망신고</a> 글에 있어요.</p>
+        <section class="faq">
+          <h2>자주 묻는 질문</h2>
+          <h3>고양이를 잃은 슬픔은 얼마나 가나요?</h3>
+          <p>정해진 기간은 없어요. 가장 아픈 시기는 몇 주에서 몇 달에 걸쳐 조금씩 옅어지지만, 기일이나 생일에 다시 찾아오기도 해요. 슬픔이 파도처럼 오는 건 자연스러워요.</p>
+          <h3>떠난 아이가 아직 곁에 있는 것 같아요.</h3>
+          <p>많은 보호자가 한동안 아이 소리를 듣거나 느낀다고 해요. 늘 곁에 있던 아이라 그래요. 시간이 지나면 천천히 옅어져요.</p>
+          <h3>새 고양이는 언제 데려와야 하나요?</h3>
+          <p>마음이 준비됐을 때요. 새 아이가 떠난 아이를 대신할 수는 없지만, 때가 되면 마음에 다시 자리가 생기는 분이 많아요.</p>
+        </section>
+        <p class="more-outro">아이가 보고 싶을 때, 멍월에서 고양이 사진 몇 장으로 3D 모습을 만들어 벚꽃 기억숲에서 다시 만날 수 있어요. 매일 밤 9시에는 아이 이름으로 등불도 띄울 수 있어요.</p>
+        </article>
+        <p class="cta"><a href="/">멍월에서 우리 아이 다시 만나기</a></p>
+        <p class="more">다른 글: <a href="/guide/rainbow-bridge/">강아지 무지개다리 뜻</a> · <a href="/guide/pet-loss/">펫로스 증후군</a> · <a href="/guide/death-report/">강아지 사망신고</a> · <a href="/guide/dying-signs/">강아지 죽기 전 증상</a> · <a href="/guide/49jae/">강아지 49재</a> · <a href="/guide/funeral/">강아지 장례 절차</a> · <a href="/guide/cat-dying-signs/">고양이 죽기 전 증상</a></p>
+      </main>
+      <footer>
+        <div>델타가이드 · 대표 한성현 · 사업자등록번호 203-11-95607 · 통신판매업 신고 제2026-경기하남-2014호 · 경기도 하남시 감일순환로 130, 601동 814호 · 고객센터 010-4999-5591 · tjdgus551775@naver.com</div>
+        <div><a href="/faq/">자주 묻는 질문</a> · <a href="/reviews/">이용 후기</a> · <a href="/#/terms">이용약관</a> · <a href="/#/privacy"><b>개인정보처리방침</b></a> · <a href="https://blog.naver.com/meongwol2">멍월 블로그</a></div>
+      </footer>
+    </div>
+  </body>
+</html>
