@@ -4,8 +4,10 @@ export async function onRequestGet({ params, request }) {
   const id = String(params.id ?? '');
   const home = Response.redirect(new URL('/', request.url).toString(), 302);
   if (!/^[a-z0-9]{12}$/.test(id)) return home;
+  // (영어 화면에서 보낸 링크는 ?l=en: 미리보기 글이 영어로)
+  const en = new URL(request.url).searchParams.get('l') === 'en' ? '?l=en' : '';
   try {
-    const got = await fetch(`https://api.meongwol.co.kr/api/tree/page/${id}`, { signal: AbortSignal.timeout(6000) });
+    const got = await fetch(`https://api.meongwol.co.kr/api/tree/page/${id}${en}`, { signal: AbortSignal.timeout(6000) });
     if (!got.ok && got.status !== 404) return home;
     return new Response(await got.text(), { status: got.status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
   } catch {
